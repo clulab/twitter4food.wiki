@@ -43,4 +43,4 @@ initializeOrganizationsToNull | set to `true` to initialize users in the trainin
 ##LocalSVM
 This model doesn't need a properties file and is run using a different class, `IndividualsBaseline`:
 
-    sbt "runMain edu.arizona.sista.twitter.IndividualsBaseline -output/path/to/output_file.txt"
+    sbt "runMain edu.arizona.sista.twitter.IndividualsBaseline -outputFile /path/to/output_file.txt"
