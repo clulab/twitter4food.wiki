@@ -16,3 +16,5 @@ To run the overweight classifier, use the following `sbt` command
      sbt "runMain org.clulab.t2dm.OverweightClassifier [...]"
 
 with `[...]` indicating the command line arguments to be specified. 
+
+TODO: allow user to specify file to train on; allow user to give an example handle to predict
