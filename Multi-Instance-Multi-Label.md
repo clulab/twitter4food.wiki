@@ -1,5 +1,5 @@
-#Running experiments
-##LocalBayes and Joint models
+# Running experiments
+## LocalBayes and Joint models
 
 Experiment parameters are defined in properties files, which contain the settings for the experiment. My experiment properties files are in `/work/dfried/twitter_miml/`, you can copy these to your own directory and run them.
 
@@ -25,14 +25,14 @@ onlyLocalTraining | set to `true` to disable EM training. This overrides twoClas
 trainY | set to `false` to prevent the state classifier from being updated (combine with `thresholded = true` to have a static threshold of 0.5)
 ySigma | regularization constant for the state prediction, default 1.0. Lower values produce stronger regularization
 
-###User Classification Parameters
+### User Classification Parameters
 name | description
 ---|---
 realValued | `true` or `false`. If `false`, use binary features from the tweets
 zSigma | regularization constant for the user prediction, default 1.0. Lower values produce stronger regularization
 binaryYFeatures | when using the normal y model (twoClassLR = false, and thresholded = false), set to `true` to force binarized features for the state prediction. You should be able to leave this to be the default, `false`.
 
-###Experiment Parameters
+### Experiment Parameters
 name | description
 ---|---
 evaluateOnDev | set to `true` to evaluate the model on the development set of users
@@ -40,7 +40,7 @@ excludeUsersWithMoreThan | set this to an integer value to filter out users from
 resultsOut | set to a file path to print the individual predictions for the training (or dev, if `evaluateOnDev = true`) sets
 initializeOrganizationsToNull | set to `true` to initialize users in the training set who have usernames that seem to be organizations (contain "restaurant", "blog", etc) to have null labels. This currently isn't implemented correctly
 
-##LocalSVM
+## LocalSVM
 This model doesn't need a properties file and is run using a different class, `IndividualsBaseline`:
 
     sbt "runMain edu.arizona.sista.twitter.IndividualsBaseline -outputFile /path/to/output_file.txt"
